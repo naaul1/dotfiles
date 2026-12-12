@@ -1,0 +1,11 @@
+[audio]
+enable_overdrive = true
+
+
+[brightness.monitor.DP-1]
+backend			= "ddcutil"
+
+[location]
+custom_schedule		= true
+sunset			= "18:00"
+sunrise			= "06:00"
