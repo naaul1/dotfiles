@@ -147,3 +147,8 @@ action = "overview-open"
 
 
 
+
+
+[output.eDP-1]
+mode = "1920x1080@60.04"
+position = [0, 0]
